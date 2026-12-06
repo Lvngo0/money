@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="배운 기술이 돈이 되는 원데이 클래스, 스킬투머니">
+  <title>스킬투머니 | 배운 기술이 돈이 되는 원데이 클래스</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="스킬투머니 홈">
+      <span class="brand-mark">S</span>
+      <span>스킬투머니</span>
+    </a>
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="#classes">강좌</a>
+      <a href="#how-to">예약 안내</a>
+    </nav>
+    <a class="header-cta" href="#classes">강좌 둘러보기 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SKILL TO MONEY · ONE-DAY CLASS</p>
+        <h1>배운 기술이<br><span>돈이 되는</span> 원데이 클래스</h1>
+        <p class="hero-description">배우고, 직접 만들고, 나만의 가능성을 시작하세요.<br>실생활에 바로 활용할 수 있는 실습 중심 강좌를 만나보세요.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#classes">강좌 확인하기 <span>→</span></a>
+          <a class="button button-secondary" href="#how-to">예약 방법</a>
+        </div>
+        <div class="hero-meta"><span>실습 중심 수업</span><i></i><span>초보자 환영</span><i></i><span>소규모 클래스</span></div>
+      </div>
+      <div class="hero-visual" aria-label="기술 학습을 상징하는 그래픽">
+        <div class="visual-top"><span></span><span></span><span></span><small>YOUR NEXT SKILL</small></div>
+        <div class="visual-content">
+          <div class="visual-icon">↗</div>
+          <p class="visual-label">LEARN A SKILL</p>
+          <strong>작은 배움이<br>새로운 기회로</strong>
+          <div class="visual-line"><span></span></div>
+          <div class="visual-bottom"><span>LEARN</span><b>→</b><span>CREATE</span><b>→</b><span>EARN</span></div>
+        </div>
+        <div class="floating-note"><span class="note-check">✓</span><span><b>오늘의 배움</b><small>내일의 가능성</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="서비스 특징">
+      <div><strong>01</strong><span>배우기 쉬운 실습형 강좌</span></div>
+      <div><strong>02</strong><span>소규모 정원 운영</span></div>
+      <div><strong>03</strong><span>기술을 활용한 새로운 시작</span></div>
+    </section>
+
+    <section class="classes-section" id="classes">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OPEN CLASSES</p>
+          <h2>실시간 원데이 강좌 좌석 현황</h2>
+          <p class="section-description">관심 있는 강좌를 선택하고 남은 좌석을 확인해 보세요.</p>
+        </div>
+        <label class="filter-control"><input type="checkbox" id="availableOnly"> 예약 가능한 강좌만 보기</label>
+      </div>
+      <div class="class-toolbar"><span id="classCount">전체 5개 강좌 표시 중</span><span class="live-indicator"><i></i> 강좌 안내</span></div>
+      <div class="class-grid" id="classGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>현재 예약 가능한 강좌가 없습니다.</p>
+    </section>
+
+    <section class="how-section" id="how-to">
+      <div class="how-intro">
+        <p class="eyebrow">HOW TO JOIN</p>
+        <h2>예약은 간단하게,<br>배움은 확실하게.</h2>
+        <p>원하는 강좌를 선택하고 신청 정보를 남겨 주세요.</p>
+      </div>
+      <div class="steps">
+        <article><span>01</span><div><h3>강좌 선택</h3><p>관심 있는 강좌의 일정과 잔여 좌석을 확인합니다.</p></div></article>
+        <article><span>02</span><div><h3>예약 신청</h3><p>이름과 연락처를 입력하고 예약을 신청합니다.</p></div></article>
+        <article><span>03</span><div><h3>참여 안내 확인</h3><p>신청 후 운영자의 안내를 확인하고 수업에 참여합니다.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>스킬투머니</span></a>
+    <p>배운 기술이 돈이 되는 원데이 클래스</p>
+    <small>© <span id="year"></span> 스킬투머니 (SkillToMoney). All rights reserved.</small>
+  </footer>
+
+  <dialog class="reservation-dialog" id="reservationDialog">
+    <form id="reservationForm" method="dialog">
+      <button class="dialog-close" type="button" id="closeDialog" aria-label="닫기">×</button>
+      <p class="eyebrow">CLASS RESERVATION</p>
+      <h2>강좌 예약 신청</h2>
+      <p class="dialog-class-name" id="dialogClassName"></p>
+      <input type="hidden" id="selectedClassId">
+      <label>이름<input id="customerName" name="name" type="text" placeholder="이름을 입력해 주세요" required maxlength="40"></label>
+      <label>연락처<input id="customerPhone" name="phone" type="tel" placeholder="연락처를 입력해 주세요" required maxlength="30"></label>
+      <p class="form-notice">신청 후 예약 확정 여부는 운영자 안내를 통해 확인해 주세요.</p>
+      <button class="button button-primary submit-button" type="submit">예약 신청하기</button>
+      <p class="form-feedback" id="formFeedback" role="status"></p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
